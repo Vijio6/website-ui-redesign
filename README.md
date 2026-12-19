@@ -2,7 +2,7 @@
 
 **Task:** Internship Task 2 – Website UI Redesign  
 **Original Website:** https://www.berkshirehathaway.com/  
-**Figma Design Link:** [Insert Your Public Figma Link Here]  
+**Figma Design Link:** https://www.figma.com/design/OZY7X34a4jxPQRg1lAiv4H/Website-UI-Redesign?node-id=0-1&t=g1QQ5muxzW5PtkJJ-1
 **Tool Used:** Figma  
 
 ---
